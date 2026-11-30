@@ -2,17 +2,17 @@
 
 <img src="assets/portfolio/builder-workbench.png" width="100%" alt="Wide navy workbench illustration with an open notebook, cargo box with code brackets, calculator, and planning tools." />
 
-Curious builder with a few too many tabs open—usually somewhere between AI tools, logistics, and practical apps. I like turning side quests into small, testable projects people can explore.
+I build software for planning and testing practical workflows. My projects range from container packing to race strategy, with demos that show both the result and what the model doesn't check.
 
-**Tools across these projects:** Python · Django · React · TypeScript · CLI and browser workflows
+## Start here
 
-## Selected projects
-
-| Project | What it does | Status |
+| Project | Try it | What the demo shows |
 | --- | --- | --- |
-| [Arena for ChatGPT + Codex](https://github.com/ZephyrianDawnstrider/arena-openai) | Budgeted tournament workflows for generating, reviewing, and refining candidate solutions. | [Released v0.3.2](https://github.com/ZephyrianDawnstrider/arena-openai/releases/tag/v0.3.2) |
-| [Asset Management System](https://github.com/ZephyrianDawnstrider/asset_management_system) · [Live app](https://asset-management-portfolio.onrender.com/) | Employee and asset records with assignment, return, and custody history. | Hosted MVP · staff sign-in required · PostgreSQL |
-| [Cargo Fit Planner](https://github.com/ZephyrianDawnstrider/cargo-fit-planner) · [Live app](https://cargo-fit-planner.onrender.com/) · [Reproduce the benchmark](https://github.com/ZephyrianDawnstrider/cargo-fit-planner#reproduce-the-packing-benchmark) | Cargo placement checks across three published dry-container profiles, an interactive 3D view, and CSV/JSON exports. | Hosted MVP · two packing orders compared on three synthetic workloads |
+| [Cargo Fit Planner](https://github.com/ZephyrianDawnstrider/cargo-fit-planner) | [Planner](https://cargo-fit-planner.onrender.com/) · [Benchmark](https://cargo-fit-planner.onrender.com/benchmark/) | One synthetic load fit **10 instead of 9 crates in the same two containers** after a bounded second attempt. Placement is checked; physical loading and savings are not established. |
+| **Pitwall Strategy** | [Race Desk](https://pitwall-strategy.onrender.com/#race-desk) | Make calls for two drivers sharing a pit box. The Lusail simulation tracks mileage by tyre set. It uses simulated timing, not a live feed. |
+| [EngCalc](https://github.com/ZephyrianDawnstrider/EngCalc) | [Calculator](https://engcalc-frontend.onrender.com/) | An educational shear calculation with units, assumptions and intermediate values visible. |
+
+**Other work:** [Arena for ChatGPT + Codex](https://github.com/ZephyrianDawnstrider/arena-openai) is an adaptation of a multi-answer review workflow. [Asset Management System](https://github.com/ZephyrianDawnstrider/asset_management_system) demonstrates checkout, return and custody history.
 
 ### Project previews
 
@@ -32,6 +32,3 @@ Curious builder with a few too many tabs open—usually somewhere between AI too
 
 Screenshots use synthetic demo data.
 
-### Side quest
-
-[EngCalc](https://github.com/ZephyrianDawnstrider/EngCalc) · [Live app](https://engcalc-frontend.onrender.com/) — Educational bolt-shank shear-yield calculator · v1 · offline after initial load · reports stay on this device.
