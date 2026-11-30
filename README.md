@@ -12,7 +12,7 @@ Curious builder with a few too many tabs open—usually somewhere between AI too
 | --- | --- | --- |
 | [Arena for ChatGPT + Codex](https://github.com/ZephyrianDawnstrider/arena-openai) | Budgeted tournament workflows for generating, reviewing, and refining candidate solutions. | [Released v0.3.2](https://github.com/ZephyrianDawnstrider/arena-openai/releases/tag/v0.3.2) |
 | [Asset Management System](https://github.com/ZephyrianDawnstrider/asset_management_system) · [Live app](https://asset-management-portfolio.onrender.com/) | Employee and asset records with assignment, return, and custody history. | Hosted MVP · staff sign-in required · PostgreSQL |
-| [Cargo Fit Planner](https://github.com/ZephyrianDawnstrider/cargo-fit-planner) · [Live app](https://cargo-fit-planner.onrender.com/) | Quantity-aware cargo placement checks, a 3D view, and exports from the displayed plan. | Hosted MVP · 28 tests · one standard 20 ft profile |
+| [Cargo Fit Planner](https://github.com/ZephyrianDawnstrider/cargo-fit-planner) · [Live app](https://cargo-fit-planner.onrender.com/) · [Reproduce the benchmark](https://github.com/ZephyrianDawnstrider/cargo-fit-planner#reproduce-the-packing-benchmark) | Cargo placement checks across three published dry-container profiles, an interactive 3D view, and CSV/JSON exports. | Hosted MVP · two packing orders compared on three synthetic workloads |
 
 ### Project previews
 
