@@ -8,7 +8,7 @@ I build software for planning and testing practical workflows. My projects range
 
 <table>
   <tr>
-    <td width="33%"><a href="https://zephyriandawnstrider.github.io/turbofan-life-explorer/demos/#pitwall"><img src="assets/portfolio/demos/pitwall.jpg" alt="Pitwall Strategy race desk" /><br><strong>▶ Pitwall Strategy</strong></a><br>Two drivers share one pit box in a simulated Las Vegas race.</td>
+    <td width="33%"><a href="https://zephyriandawnstrider.github.io/turbofan-life-explorer/demos/#pitwall"><img src="assets/portfolio/demos/pitwall.jpg" alt="Pitwall Strategy simulated pit-stop comparison" /><br><strong>▶ Pitwall Strategy</strong></a><br>Compare the cost of a pit stop under green and under a virtual safety car.</td>
     <td width="33%"><a href="https://zephyriandawnstrider.github.io/turbofan-life-explorer/demos/#cargo-fit"><img src="assets/portfolio/demos/cargo-fit.jpg" alt="Cargo Fit Planner packing preview" /><br><strong>▶ Cargo Fit Planner</strong></a><br>Fit one more crate into the same two containers.</td>
     <td width="33%"><a href="https://zephyriandawnstrider.github.io/turbofan-life-explorer/demos/#jet-failure"><img src="assets/portfolio/demos/jet-failure.jpg" alt="Jet Engine Failure Predictor" /><br><strong>▶ Jet Engine Failure Predictor</strong></a><br>Follow the remaining-life estimate for one of NASA's simulated turbofans.</td>
   </tr>
