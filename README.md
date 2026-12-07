@@ -6,6 +6,8 @@ I build software for planning and testing practical workflows. My projects range
 
 ## Watch the demos
 
+[LeadLedger CRM: 63-second walkthrough](https://github.com/ZephyrianDawnstrider/leadledger-crm/releases/tag/v3.0.0-demo) · A fictional deal moves from sales to payment across six role workspaces.
+
 <table>
   <tr>
     <td width="33%"><a href="https://zephyriandawnstrider.github.io/turbofan-life-explorer/demos/#pitwall"><img src="assets/portfolio/demos/pitwall.jpg" alt="Pitwall Strategy simulated pit-stop comparison" /><br><strong>▶ Pitwall Strategy</strong></a><br>Compare the cost of a pit stop under green and under a virtual safety car.</td>
